@@ -23,6 +23,7 @@ backend/*.db-journal
 backend/uploads/
 backend/models/*.pth
 backend/.pytest_cache/
+venv/
 .swiftpm/
 migrate_working_dir/
 
