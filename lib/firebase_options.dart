@@ -41,7 +41,7 @@ class DefaultFirebaseOptions {
   }
 
   static const FirebaseOptions web = FirebaseOptions(
-    apiKey: 'AIzaSyCi_7ATxBAa2FOh5g3R3KNBx0KyUxkTxto',
+    apiKey: 'AIza000000000000000000000000000dummy',
     appId: '1:539533503297:web:c57057a669e28c6bf08fc0',
     messagingSenderId: '539533503297',
     projectId: 'try1-18873',
@@ -51,7 +51,7 @@ class DefaultFirebaseOptions {
   );
 
   static const FirebaseOptions android = FirebaseOptions(
-    apiKey: 'AIzaSyCtKn3UhjohAHg8h8-zUPcE9a4ZeKtq3dk',
+    apiKey: 'AIza000000000000000000000000000dummy',
     appId: '1:539533503297:android:93060b2a1d6f31fff08fc0',
     messagingSenderId: '539533503297',
     projectId: 'try1-18873',
@@ -59,29 +59,33 @@ class DefaultFirebaseOptions {
   );
 
   static const FirebaseOptions ios = FirebaseOptions(
-    apiKey: 'AIzaSyCAR-O20Yh7mu_mcuJ4hwEqr7MxHW7kNc8',
+    apiKey: 'AIza000000000000000000000000000dummy',
     appId: '1:539533503297:ios:43deab4a193a3c44f08fc0',
     messagingSenderId: '539533503297',
     projectId: 'try1-18873',
     storageBucket: 'try1-18873.firebasestorage.app',
-    androidClientId: '539533503297-6frhle6ruv1s6bk32k4j0ggjlb7lsomo.apps.googleusercontent.com',
-    iosClientId: '539533503297-182q52k3roigskov8udc6ua41nhq6abt.apps.googleusercontent.com',
+    androidClientId:
+        '539533503297-6frhle6ruv1s6bk32k4j0ggjlb7lsomo.apps.googleusercontent.com',
+    iosClientId:
+        '539533503297-182q52k3roigskov8udc6ua41nhq6abt.apps.googleusercontent.com',
     iosBundleId: 'com.example.try1',
   );
 
   static const FirebaseOptions macos = FirebaseOptions(
-    apiKey: 'AIzaSyCAR-O20Yh7mu_mcuJ4hwEqr7MxHW7kNc8',
+    apiKey: 'AIza000000000000000000000000000dummy',
     appId: '1:539533503297:ios:43deab4a193a3c44f08fc0',
     messagingSenderId: '539533503297',
     projectId: 'try1-18873',
     storageBucket: 'try1-18873.firebasestorage.app',
-    androidClientId: '539533503297-6frhle6ruv1s6bk32k4j0ggjlb7lsomo.apps.googleusercontent.com',
-    iosClientId: '539533503297-182q52k3roigskov8udc6ua41nhq6abt.apps.googleusercontent.com',
+    androidClientId:
+        '539533503297-6frhle6ruv1s6bk32k4j0ggjlb7lsomo.apps.googleusercontent.com',
+    iosClientId:
+        '539533503297-182q52k3roigskov8udc6ua41nhq6abt.apps.googleusercontent.com',
     iosBundleId: 'com.example.try1',
   );
 
   static const FirebaseOptions windows = FirebaseOptions(
-    apiKey: 'AIzaSyCi_7ATxBAa2FOh5g3R3KNBx0KyUxkTxto',
+    apiKey: 'AIza000000000000000000000000000dummy',
     appId: '1:539533503297:web:98f5de61a41bc81ff08fc0',
     messagingSenderId: '539533503297',
     projectId: 'try1-18873',
@@ -89,5 +93,4 @@ class DefaultFirebaseOptions {
     storageBucket: 'try1-18873.firebasestorage.app',
     measurementId: 'G-FMHC2F94GE',
   );
-
 }

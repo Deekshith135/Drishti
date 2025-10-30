@@ -28,7 +28,8 @@
       ],
       "api_key": [
         {
-          "current_key": "AIzaSyCtKn3UhjohAHg8h8-zUPcE9a4ZeKtq3dk"
+          // NOTE: This is a dummy API key for GitHub. Replace with your actual API key before running the app
+          "current_key": "AIza000000000000000000000000000dummy"
         }
       ],
       "services": {
